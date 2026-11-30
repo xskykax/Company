@@ -1,507 +1,351 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Кофейня "Аромат" — Искусство кофе в каждой чашке</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://images.unsplash.com">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CompAny — компьютерный клуб | ПК 500 ₽/час, VIP-комната 1000 ₽/час</title>
+  <meta name="description" content="Компьютерный клуб CompAny: игровое место на ПК — 500 ₽/час, VIP-комната для команды — 1000 ₽/час. Онлайн-бронирование на удобное время.">
+  <link rel="canonical" href="https://example.com/">
+  <!-- PLACEHOLDER: заменить example.com на реальный домен в canonical, OG и sitemap.xml -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="CompAny">
+  <meta property="og:title" content="CompAny — компьютерный клуб">
+  <meta property="og:description" content="ПК — 500 ₽/час, VIP-комната — 1000 ₽/час. Бронируй место онлайн.">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/assets/hero-1920.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1200">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/webp" href="assets/favicon.webp">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-    <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
-    <header>
-        <nav aria-label="Основная навигация">
-            <div class="logo">
-                <div class="logo-icon" aria-hidden="true">☕</div>
-                <span>Аромат</span>
-            </div>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
 
-            <button class="mobile-menu-toggle" aria-label="Открыть меню" aria-expanded="false">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="#top" aria-label="CompAny — на главную">
+        <img src="assets/logo.webp" alt="Логотип компьютерного клуба CompAny" width="248" height="247">
+      </a>
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="#features">Клуб</a>
+        <a href="#prices">Цены</a>
+        <a href="#faq">FAQ</a>
+        <a href="#booking">Бронь</a>
+      </nav>
+      <a class="btn btn--primary btn--sm" href="#booking">Забронировать</a>
+    </div>
+  </header>
 
-            <div class="nav-center">
-                <ul class="nav-links">
-                    <li><a href="#home">Главная</a></li>
-                    <li><a href="#story">История</a></li>
-                    <li><a href="#menu">Меню</a></li>
-                    <li><a href="#process">Процесс</a></li>
-                    <li><a href="#testimonials">Отзывы</a></li>
-                    <li><a href="#contact">Контакты</a></li>
-                </ul>
-            </div>
-            <div class="nav-right">
-                <a href="tel:+74951234567" class="nav-contact" aria-label="Позвонить нам">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                    </svg>
-                    <span>+7 (495) 123-45-67</span>
-                </a>
-                <a href="#contact" class="nav-cta" aria-label="Забронировать столик">Бронировать</a>
-            </div>
-        </nav>
-    </header>
-
-    <main id="main-content">
-        <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1 class="hero-title">Искусство кофе<br>в каждой чашке</h1>
-            <p class="hero-subtitle">Место, где традиции встречаются с современностью</p>
-            <a href="#menu" class="cta-button">Открыть меню</a>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero__media" aria-hidden="true">
+        <picture>
+          <source type="image/webp" srcset="assets/hero-960.webp 960w, assets/hero-1920.webp 1920w" sizes="100vw">
+          <img src="assets/hero-1920.jpg" alt="" width="1728" height="1080" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="container hero__inner">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Компьютерный клуб</p>
+        <h1 class="hero__title">Час игры — <span class="accent">500 ₽</span></h1>
+        <p class="hero__text">Бронируй ПК или VIP-комнату на удобное время. Приходи один или собирай команду — место в клубе ждёт.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#booking">Забронировать</a>
+          <a class="btn btn--ghost" href="#prices">Смотреть цены</a>
         </div>
-        <div class="scroll-indicator">
-            <a href="#story" aria-label="Прокрутить к следующей секции">
-                <span aria-hidden="true">Листайте вниз</span>
-                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 5v14M19 12l-7 7-7-7"/>
-                </svg>
-            </a>
-        </div>
+        <ul class="hero__facts">
+          <li><strong>ПК</strong> 500 ₽/час</li>
+          <li><strong>VIP-комната</strong> 1000 ₽/час</li>
+        </ul>
+      </div>
     </section>
 
-    <section class="stats">
-        <div class="stats-container">
-            <div class="stat-item">
-                <div class="stat-number" data-count="15">15</div>
-                <div class="stat-label">Сортов кофе</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="1200">1200</div>
-                <div class="stat-label">Чашек в день</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="6">6</div>
-                <div class="stat-label">Лет опыта</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="98">98</div>
-                <div class="stat-label">% довольных гостей</div>
-            </div>
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>01 / Почему CompAny</p>
+          <h2 class="section__title">Клуб, в который хочется вернуться</h2>
         </div>
+        <div class="features">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 class="card__title">Цена без сюрпризов</h3>
+            <p class="card__text">Час на ПК — 500 ₽, VIP-комната — 1000 ₽. Платишь за время, которое играешь.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M4 20h16M9 20v-6h6v6"/></svg>
+            </div>
+            <h3 class="card__title">VIP-комната под команду</h3>
+            <p class="card__text">Отдельная комната целиком в вашем распоряжении — удобно, когда играете составом.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+            </div>
+            <h3 class="card__title">Бронь онлайн</h3>
+            <p class="card__text">Выбери дату и время на сайте — оставь заявку, и мы подтвердим бронь.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="story" class="story reveal-section">
-        <div class="story-content">
-            <div class="story-text">
-                <span class="section-label">Наша история</span>
-                <h2 class="section-title">Путешествие длиной в тысячу миль начинается с одной чашки</h2>
-                <p class="large-text">История кофейни "Аромат" началась в 2020 году с простой, но смелой идеи — создать место, где каждый сможет прикоснуться к настоящей культуре кофе.</p>
-                <p>Мы объездили десятки плантаций в Эфиопии, Колумбии и Бразилии, чтобы найти лучшие зерна. Каждое утро мы обжариваем их на собственном оборудовании, сохраняя уникальный профиль вкуса.</p>
-                <p>Наша команда бариста прошла обучение у лучших мастеров мира. Мы не просто готовим кофе — мы создаем впечатления.</p>
-                <div class="signature">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&q=80&fm=webp" alt="Основатель" class="signature-photo" width="100" height="100">
-                    <div>
-                        <div class="signature-name">Александр Петров</div>
-                        <div class="signature-title">Основатель и главный бариста</div>
-                    </div>
-                </div>
-            </div>
-            <div class="story-images">
-                <div class="story-image-main">
-                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=1200&q=80&fm=webp" alt="Интерьер кофейни" loading="lazy" width="1200" height="800">
-                </div>
-                <div class="story-image-accent">
-                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&q=80&fm=webp" alt="Кофейные зерна" loading="lazy" width="800" height="600">
-                </div>
-            </div>
+    <section class="section section--alt" id="prices">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>02 / Цены</p>
+          <h2 class="section__title">Два формата — один клуб</h2>
         </div>
+        <div class="prices">
+          <article class="price-card reveal">
+            <p class="price-card__label">Стандарт</p>
+            <h3 class="price-card__title">ПК</h3>
+            <p class="price-card__price"><span>500 ₽</span><small>/ час</small></p>
+            <ul class="price-card__list">
+              <li>Игровое место в общем зале</li>
+              <li>Час игры на ПК</li>
+              <li>Бронь по времени</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#booking">Забронировать ПК</a>
+          </article>
+          <article class="price-card price-card--vip reveal">
+            <p class="price-card__label">Для команды</p>
+            <h3 class="price-card__title">VIP-комната</h3>
+            <p class="price-card__price"><span>1000 ₽</span><small>/ час</small></p>
+            <ul class="price-card__list">
+              <li>Отдельная комната на компанию</li>
+              <li>Час игры</li>
+              <li>Бронь по времени</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#booking">Забронировать комнату</a>
+          </article>
+        </div>
+        <p class="prices__note reveal">Оплата за время игры. Стоимость Solo и Home VIP — уточняйте при бронировании. Бронь — по заявке на сайте.</p>
+      </div>
     </section>
 
-    <section class="parallax-section">
-        <div class="parallax-content">
-            <h2 class="parallax-text">"Кофе — это искусство, требующее мастерства"</h2>
+    <section class="section" id="zones">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>03 / Форматы</p>
+          <h2 class="section__title">Четыре зоны — под настроение</h2>
         </div>
+        <div class="zones">
+          <article class="zone-card reveal">
+            <h3 class="zone-card__title">Standard</h3>
+            <p class="zone-card__desc">Мощные ПК в просторном зале</p>
+            <p class="zone-card__specs">RTX 5060 16&nbsp;GB · Intel Core i5-13400F · RAM 32&nbsp;GB · Samsung 240&nbsp;Гц</p>
+          </article>
+          <article class="zone-card reveal">
+            <h3 class="zone-card__title">Solo</h3>
+            <p class="zone-card__desc">Персональные комнаты со спокойной атмосферой</p>
+            <p class="zone-card__specs">RTX 5070 · Core i5-13400F · RAM 32&nbsp;GB · AOC 240&nbsp;Гц</p>
+          </article>
+          <article class="zone-card reveal">
+            <h3 class="zone-card__title">VIP</h3>
+            <p class="zone-card__desc">Максимальный уровень комфорта и мощнейшее железо</p>
+            <p class="zone-card__specs">RTX 5060&nbsp;Ti · Core i5-13400F · RAM 32&nbsp;GB · ASUS 280&nbsp;Гц</p>
+          </article>
+          <article class="zone-card reveal">
+            <h3 class="zone-card__title">Home VIP</h3>
+            <p class="zone-card__desc">Премиальное игровое пространство с домашним комфортом, массажным креслом и PS</p>
+            <p class="zone-card__specs">RTX 5070 · Intel Core i5-13400F · RAM 16&nbsp;GB · Samsung 270&nbsp;Гц</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="menu" class="menu reveal-section">
-        <div class="menu-header">
-            <span class="section-label">Наше меню</span>
-            <h2 class="section-title">Тщательно отобранные напитки</h2>
-            <p class="section-description">Каждый напиток — результат многолетнего опыта и страсти к совершенству</p>
+    <section class="section section--alt" id="atmosphere">
+      <div class="container atmosphere">
+        <div class="atmosphere__media reveal">
+          <img src="assets/hero-1920.webp" alt="Игровой зал клуба CompAny: кресла, столы с ПК и красная подсветка" width="1728" height="1080" loading="lazy">
         </div>
-
-        <!-- Напитки -->
-        <h3 class="menu-category-title">Кофейные напитки</h3>
-        <div class="menu-grid">
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1579992357154-faf4bde95b3d?w=600&q=80&fm=webp" alt="Эспрессо" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Эспрессо</h3>
-                    <p>Классический крепкий кофе из отборных арабики. Интенсивный вкус с нотами темного шоколада.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 150 рублей">150₽</span>
-                        <span class="menu-badge">Популярное</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&q=80&fm=webp" alt="Капучино" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Капучино</h3>
-                    <p>Идеальный баланс эспрессо и нежной молочной пенки. Бархатистая текстура и мягкий вкус.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 200 рублей">200₽</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=600&q=80&fm=webp" alt="Латте" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Латте</h3>
-                    <p>Мягкий кофе с большим количеством молока. Возможность добавить сиропы на ваш вкус.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 220 рублей">220₽</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=600&q=80&fm=webp" alt="Айс-кофе" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Колд брю</h3>
-                    <p>Кофе холодной экстракции. 18 часов медленного заваривания для максимальной мягкости.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 280 рублей">280₽</span>
-                        <span class="menu-badge">Новинка</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1545665225-b23b99e4d45e?w=600&q=80&fm=webp" alt="Флэт уайт" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Флэт уайт</h3>
-                    <p>Австралийская классика. Двойной эспрессо с микропенкой. Для истинных ценителей.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 240 рублей">240₽</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=80&fm=webp" alt="Авторский напиток" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Раф кофе</h3>
-                    <p>Нежный напиток со сливками и ванилью. Создан в Москве, любим во всем мире.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 260 рублей">260₽</span>
-                        <span class="menu-badge">Хит сезона</span>
-                    </div>
-                </div>
-            </div>
+        <div class="atmosphere__body reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>04 / Атмосфера</p>
+          <h2 class="section__title">Тёмный зал, яркая подсветка, никаких отвлечений</h2>
+          <p>Игровые кресла, столы с ПК и красная подсветка — всё для того, чтобы сосредоточиться на игре. Приходи один или с командой: в общем зале есть места для соло-игр, в VIP-комнате — для состава.</p>
+          <ul class="atmosphere__list">
+            <li>Игровые места в общем зале</li>
+            <li>VIP-комната под команду</li>
+            <li>Бронь по времени</li>
+          </ul>
         </div>
-
-        <!-- Десерты -->
-        <h3 class="menu-category-title">Десерты</h3>
-        <div class="menu-grid">
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80&fm=webp" alt="Чизкейк" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Чизкейк Нью-Йорк</h3>
-                    <p>Классический американский чизкейк на основе сливочного сыра. Нежная текстура и насыщенный вкус.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 280 рублей">280₽</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80&fm=webp" alt="Тирамису" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Тирамису</h3>
-                    <p>Итальянский десерт с кофе и маскарпоне. Готовим по традиционному рецепту из печенья савоярди.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 320 рублей">320₽</span>
-                        <span class="menu-badge">Популярное</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80&fm=webp" alt="Брауни" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Брауни с орехами</h3>
-                    <p>Шоколадный пирог с хрустящей корочкой и влажной серединкой. Подаём с шариком ванильного мороженого.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 250 рублей">250₽</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80&fm=webp" alt="Круассан" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Круассан с шоколадом</h3>
-                    <p>Французская выпечка из слоёного теста с бельгийским шоколадом. Свежая выпечка каждое утро.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 180 рублей">180₽</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Завтраки -->
-        <h3 class="menu-category-title">Завтраки</h3>
-        <div class="menu-grid">
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=600&q=80&fm=webp" alt="Панкейки" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Панкейки с ягодами</h3>
-                    <p>Пышные американские панкейки со свежими ягодами, кленовым сиропом и взбитыми сливками.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 380 рублей">380₽</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?w=600&q=80&fm=webp" alt="Яйца Бенедикт" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Яйца Бенедикт</h3>
-                    <p>Классический английский завтрак: яйца пашот на хрустящих тостах с беконом и соусом холландез.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 420 рублей">420₽</span>
-                        <span class="menu-badge">Популярное</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80&fm=webp" alt="Гранола" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Гранола с йогуртом</h3>
-                    <p>Домашняя гранола с орехами, греческий йогурт, свежие фрукты и мёд. Легкий и полезный выбор.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 320 рублей">320₽</span>
-                    </div>
-                </div>
-            </div>
-            <div class="menu-item">
-                <div class="menu-item-image">
-                    <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=600&q=80&fm=webp" alt="Авокадо тост" loading="lazy" width="600" height="600">
-                </div>
-                <div class="menu-item-content">
-                    <h3>Тост с авокадо</h3>
-                    <p>Ржаной хлеб с гуакамоле, яйцом пашот, микрозеленью и семенами чиа. Идеален для здорового старта дня.</p>
-                    <div class="menu-item-footer">
-                        <span class="price" aria-label="Цена 360 рублей">360₽</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="menu-cta">
-            <p class="menu-note">Все напитки можно заказать на растительном молоке без дополнительной платы</p>
-        </div>
+      </div>
     </section>
 
-    <section id="process" class="process reveal-section">
-        <div class="process-header">
-            <span class="section-label">Как мы работаем</span>
-            <h2 class="section-title">От зерна до чашки</h2>
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>05 / Отзывы</p>
+          <h2 class="section__title">Что говорят гости</h2>
         </div>
-        <div class="process-timeline">
-            <div class="timeline-item">
-                <div class="timeline-number">01</div>
-                <div class="timeline-content">
-                    <h3>Отбор зерна</h3>
-                    <p>Работаем напрямую с фермерами в Эфиопии, Колумбии и Бразилии. Выбираем только зерна категории specialty — лучшие 5% мирового урожая.</p>
-                </div>
-                <div class="timeline-image">
-                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&q=80&fm=webp" alt="Кофейные зерна на плантации" loading="lazy" width="600" height="400">
-                </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-number">02</div>
-                <div class="timeline-content">
-                    <h3>Обжарка</h3>
-                    <p>Обжариваем небольшими партиями на собственном оборудовании. Каждый сорт получает уникальный профиль обжарки, раскрывающий его лучшие качества.</p>
-                </div>
-                <div class="timeline-image">
-                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=80&fm=webp" alt="Процесс обжарки кофе" loading="lazy" width="600" height="400">
-                </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-number">03</div>
-                <div class="timeline-content">
-                    <h3>Приготовление</h3>
-                    <p>Наши бариста прошли обучение у чемпионов мира. Каждый напиток готовится вручную с идеальной точностью — температура, давление, время.</p>
-                </div>
-                <div class="timeline-image">
-                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=80&fm=webp" alt="Бариста готовит кофе" loading="lazy" width="600" height="400">
-                </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-number">04</div>
-                <div class="timeline-content">
-                    <h3>Наслаждение</h3>
-                    <p>Результат нашей работы — идеальная чашка кофе, которая подарит вам незабываемые впечатления и зарядит энергией на весь день.</p>
-                </div>
-                <div class="timeline-image">
-                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80&fm=webp" alt="Готовый кофе" loading="lazy" width="600" height="400">
-                </div>
-            </div>
+        <div class="reviews">
+          <figure class="review reveal">
+            <blockquote>Пришли с пацанами в VIP на три часа. Никто не мешает, компы тянут всё. Взяли ещё час — не пожалели.</blockquote>
+            <figcaption><strong>Артём, 19</strong><span>VIP-комната</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>Хожу после школы в Standard. Места хватает, кресла удобные, сеть не лагает. 500 за час — честно.</blockquote>
+            <figcaption><strong>Даша, 16</strong><span>Standard</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>Брал Home VIP на день рождения. Массажное кресло — отдельная любовь. Вернусь ещё.</blockquote>
+            <figcaption><strong>Кирилл, 22</strong><span>Home VIP</span></figcaption>
+          </figure>
         </div>
+      </div>
     </section>
 
-    <section id="testimonials" class="testimonials reveal-section">
-        <div class="testimonials-header">
-            <span class="section-label">Отзывы</span>
-            <h2 class="section-title">Что говорят наши гости</h2>
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>06 / FAQ</p>
+          <h2 class="section__title">Частые вопросы</h2>
         </div>
-        <div class="testimonials-grid">
-            <div class="testimonial-card">
-                <div class="testimonial-stars" role="img" aria-label="Рейтинг: 5 из 5 звёзд">
-                    <span aria-hidden="true">★★★★★</span>
-                </div>
-                <p class="testimonial-text">"Лучший кофе в городе! Флэт уайт здесь просто божественный. Бариста знают свое дело на все 100%. Атмосфера уютная, можно работать за ноутбуком."</p>
-                <div class="testimonial-author">
-                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&q=80&fm=webp" alt="Анна Соколова" width="100" height="100">
-                    <div>
-                        <div class="author-name">Анна Соколова</div>
-                        <div class="author-title">Постоянный гость</div>
-                    </div>
-                </div>
-            </div>
-            <div class="testimonial-card">
-                <div class="testimonial-stars" role="img" aria-label="Рейтинг: 5 из 5 звёзд">
-                    <span aria-hidden="true">★★★★★</span>
-                </div>
-                <p class="testimonial-text">"Открыл для себя это место месяц назад и теперь прихожу каждое утро. Эспрессо готовят безупречно. Ребята, вы молодцы!"</p>
-                <div class="testimonial-author">
-                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&q=80&fm=webp" alt="Дмитрий Волков" width="100" height="100">
-                    <div>
-                        <div class="author-name">Дмитрий Волков</div>
-                        <div class="author-title">Любитель эспрессо</div>
-                    </div>
-                </div>
-            </div>
-            <div class="testimonial-card">
-                <div class="testimonial-stars" role="img" aria-label="Рейтинг: 5 из 5 звёзд">
-                    <span aria-hidden="true">★★★★★</span>
-                </div>
-                <p class="testimonial-text">"Идеальное место для встречи с друзьями. Десерты восхитительны, а колд брю летом — просто спасение. Рекомендую всем!"</p>
-                <div class="testimonial-author">
-                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&q=80&fm=webp" alt="Елена Морозова" width="100" height="100">
-                    <div>
-                        <div class="author-name">Елена Морозова</div>
-                        <div class="author-title">Частый гость</div>
-                    </div>
-                </div>
-            </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Как забронировать место?</summary>
+            <p>Заполни форму на сайте: имя, телефон, дата и время. Мы свяжемся, чтобы подтвердить бронь.</p>
+          </details>
+          <details>
+            <summary>Сколько стоит час игры?</summary>
+            <p>ПК (Standard) — 500 ₽ в час, VIP-комната — 1000 ₽ в час. Стоимость Solo и Home VIP уточняйте при бронировании.</p>
+          </details>
+          <details>
+            <summary>Чем отличаются зоны?</summary>
+            <p>Standard — ПК в общем зале. Solo — персональная комната. VIP — комната для компании с топовым железом. Home VIP — премиум-пространство с массажным креслом и PS.</p>
+          </details>
+          <details>
+            <summary>Во сколько вы работаете?</summary>
+            <p>Каждый день с 12:00 до 02:00.</p>
+          </details>
+          <details>
+            <summary>Можно ли прийти компанией?</summary>
+            <p>Да. Для компании подойдёт VIP-комната — она рассчитана на игру составом.</p>
+          </details>
+          <details>
+            <summary>Можно ли забронировать на несколько часов?</summary>
+            <p>Да, укажи в заявке удобное время — подтвердим бронь.</p>
+          </details>
         </div>
+      </div>
     </section>
 
-    <section id="contact" class="contact reveal-section">
-        <div class="contact-header">
-            <span class="section-label">Контакты</span>
-            <h2 class="section-title">Приходите к нам</h2>
-            <p class="section-description">Мы рады видеть вас каждый день</p>
+    <section class="section" id="booking">
+      <div class="container booking">
+        <div class="booking__info reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>07 / Бронь</p>
+          <h2 class="section__title">Забронируй место</h2>
+          <p>Оставь заявку — свяжемся и подтвердим время. Если не дозвонились, напиши на почту.</p>
+          <ul class="contacts">
+            <li><span>Телефон</span> +7 (900) 000-00-00</li>
+            <li><span>Email</span> hello@company-club.ru</li>
+            <li><span>Адрес</span> г. Москва, ул. Примерная, 1</li>
+            <li><span>Часы работы</span> ежедневно 12:00–02:00</li>
+          </ul>
         </div>
-        <div class="contact-content">
-            <div class="contact-info">
-                <div class="contact-item">
-                    <svg class="contact-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                    </svg>
-                    <div>
-                        <h3>Адрес</h3>
-                        <p>ул. Пушкина, д. 42<br>Москва, 125009</p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <svg class="contact-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                    </svg>
-                    <div>
-                        <h3>Телефон</h3>
-                        <p><a href="tel:+74951234567" aria-label="Позвонить по телефону +7 495 123 45 67">+7 (495) 123-45-67</a></p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <svg class="contact-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                    <div>
-                        <h3>Часы работы</h3>
-                        <p>Понедельник - Пятница: 7:00 - 22:00<br>Суббота - Воскресенье: 8:00 - 23:00</p>
-                    </div>
-                </div>
+
+        <form class="form reveal" id="booking-form" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" autocomplete="name" maxlength="40" required aria-describedby="name-error">
+              <p class="field__error" id="name-error" aria-live="polite"></p>
             </div>
-            <div class="contact-map">
-                <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1200&q=80&fm=webp" alt="Карта расположения" loading="lazy" width="1200" height="800">
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" maxlength="20" required aria-describedby="phone-error">
+              <p class="field__error" id="phone-error" aria-live="polite"></p>
             </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="date">Дата</label>
+              <input id="date" name="date" type="date" required aria-describedby="date-error">
+              <p class="field__error" id="date-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="time">Время</label>
+              <input id="time" name="time" type="time" required aria-describedby="time-error">
+              <p class="field__error" id="time-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="zone">Зона</label>
+            <select id="zone" name="zone" required aria-describedby="zone-error">
+              <option value="pc">Standard — ПК, 500 ₽/час</option>
+              <option value="vip">VIP-комната — 1000 ₽/час</option>
+              <option value="solo">Solo — персональная комната</option>
+              <option value="home">Home VIP — премиум</option>
+            </select>
+            <p class="field__error" id="zone-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="comment">Комментарий <span class="optional">— необязательно</span></label>
+            <textarea id="comment" name="comment" rows="3" maxlength="300" placeholder="Сколько вас, на сколько часов и т. п."></textarea>
+            <p class="field__error" id="comment-error" aria-live="polite"></p>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <label for="website">Не заполняйте это поле</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <label class="check">
+            <input type="checkbox" name="consent" id="consent" required aria-describedby="consent-error">
+            <span>Согласен на обработку персональных данных</span>
+          </label>
+          <p class="field__error" id="consent-error" aria-live="polite"></p>
+
+          <button class="btn btn--primary btn--block" type="submit">Отправить заявку</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="form-success" id="form-success" hidden>
+          <h3>Заявка отправлена</h3>
+          <p>Спасибо! Мы свяжемся с вами, чтобы подтвердить время.</p>
+          <button class="btn btn--ghost" type="button" id="form-again">Оставить ещё одну заявку</button>
         </div>
+      </div>
     </section>
+  </main>
 
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3 class="footer-logo">Аромат</h3>
-                <p>Место, где каждая чашка<br>рассказывает историю</p>
-            </div>
-            <div class="footer-section">
-                <h4>Меню</h4>
-                <ul>
-                    <li><a href="#menu">Напитки</a></li>
-                    <li><a href="#menu">Десерты</a></li>
-                    <li><a href="#menu">Завтраки</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>О нас</h4>
-                <ul>
-                    <li><a href="#story">Наша история</a></li>
-                    <li><a href="#process">Процесс</a></li>
-                    <li><a href="#testimonials">Отзывы</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Контакты</h4>
-                <ul>
-                    <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
-                    <li><a href="mailto:hello@aroma.coffee">hello@aroma.coffee</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Кофейня "Аромат". Все права защищены.</p>
-            <nav class="social-links" aria-label="Социальные сети">
-                <a href="#" aria-label="Наш Instagram">Instagram</a>
-                <a href="#" aria-label="Наш Facebook">Facebook</a>
-                <a href="#" aria-label="Наша страница ВКонтакте">VK</a>
-            </nav>
-        </div>
-    </footer>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-    <script src="script.js" defer></script>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.webp" alt="Логотип CompAny" width="248" height="247" loading="lazy">
+        <p>Компьютерный клуб. ПК — 500 ₽/час, VIP-комната — 1000 ₽/час.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#features">Клуб</a>
+        <a href="#prices">Цены</a>
+        <a href="#faq">FAQ</a>
+        <a href="#booking">Бронь</a>
+      </nav>
+      <div class="footer__contacts">
+        <p>Телефон: +7 (900) 000-00-00</p>
+        <p>Email: hello@company-club.ru</p>
+        <p>Адрес: г. Москва, ул. Примерная, 1</p>
+        <p>Ежедневно 12:00–02:00</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> CompAny</p>
+      <p>Шаблон сайта — данные-заглушки</p>
+    </div>
+  </footer>
 </body>
 </html>
